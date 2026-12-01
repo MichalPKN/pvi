@@ -8,6 +8,8 @@
 | 2. | 1.10.2026  | [Lokální zájmové body a oblasti I](slides/pvi-02-keypoints.pdf) | Harris, LoG, DoG                                                   |
 | 3. | 8.10.2026  | [Lokální zájmové body a oblasti II](slides/pvi-03-features.pdf) | SIFT, approx. NN, SURF, MSER, ORB a další                          |
 | 4. | 15.10.2026 | [Zarovnání obrazů](slides/pvi-04-registration.pdf)              | geometrické transformace a odhad, RANSAC, Hough, detekce, panorama |
+| 5. | 29.10.2026 | [Kalibrace kamery, stereo](slides/pvi-05-stereo.pdf)            | lin. model, kalibrace, stereo, epipolární geometrie, triangulace   |
+| 6. | 19.11.2026 | [Úvod do strojového učení a klasifikace](slides/pvi-07-ml.pdf)  | lin. klasifikace, gradient descent, zpětná propagace, MLP          |
 
 
 ## Cvičení
@@ -15,11 +17,12 @@
 - Odevzdání úlohy po termínu bude penalizováno odečtením 50 % bodů.
 - Další podmínky a známkování jsou v přednášce [Úvod](slides/ans-00-intro.pdf).
 
-| #  | úloha                                              | body    | deadline   |
-|----|----------------------------------------------------|---------|------------|
-| 1. | [colors](assignments/colors.ipynb)                 | 17      | 28.10.2026 |
-| 2. | [sunflowers](assignments/sunflowers.ipynb)         | 21 (+9) | 9.11.2026  |
-| 3. | [id_recognition](assignments/id_recognition.ipynb) | 19 (+4) | 16.11.2026 |
+| #  | úloha                                                    | body    | deadline   |
+|----|----------------------------------------------------------|---------|------------|
+| 1. | [colors](assignments/colors.ipynb)                       | 17      | 28.10.2026 |
+| 2. | [sunflowers](assignments/sunflowers.ipynb)               | 21 (+9) | 9.11.2026  |
+| 3. | [id_recognition](assignments/id_recognition.ipynb)       | 19 (+4) | 16.11.2026 |
+| 4. | [digit_recognition](assignments/digit_recognition.ipynb) | 15 (+5) | 7.12.2026  |
 
 
 ## Nastavení
